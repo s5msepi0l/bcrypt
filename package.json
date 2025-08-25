@@ -1,0 +1,8 @@
+{
+  "name": "CIA-bcrypt",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0"
+  }
+}
